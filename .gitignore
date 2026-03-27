@@ -1,0 +1,14 @@
+# dataset — too large for GitHub (~7.8GB), see README for download
+data/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# system
+.DS_Store
+
+# claude internals
+.claude/
